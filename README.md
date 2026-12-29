@@ -2,7 +2,7 @@
 
 <img src="docs/icon.png" width="128" alt="A chicken with a gaming headset">
 
-# CS2 Traker
+# CS2tracker
 
 Your Premier and Competitive matches, with stats and the mistakes worth fixing. They show up by themselves.
 
@@ -24,7 +24,7 @@ Free. For Windows.
 ## How to use it
 
 1. Start **Steam** and sign in. Close CS2.
-2. Open **CS2 Traker**. Your matches appear in its window after a minute or two.
+2. Open **CS2tracker**. Your matches appear in its window after a minute or two.
 3. That's it. Leave it running and play. New matches appear after you close CS2.
 
 When you close the window, the program stays next to the clock, as a small chicken. Right-click it to check for matches, start it with Windows, or quit.
@@ -34,7 +34,7 @@ Under **Settings** you choose the theme, the text size, what opens first and how
 
 The **Aim trainer** page has one-minute exercises for flicks, headshots and tracking. **Your duels** lets you fight again up to ten gunfights you lost in your matches. Type in your CS2 sensitivity first, so the mouse turns as in the game. Paste your CS2 crosshair code to play with your own crosshair.
 
-![A match in CS2 Traker](docs/app.png)
+![A match in CS2tracker](docs/app.png)
 
 <details>
 <summary><b>Something is not working</b></summary>
@@ -47,7 +47,7 @@ The **Aim trainer** page has one-minute exercises for flicks, headshots and trac
 - **FACEIT matches?** Open the match on FACEIT and click **Watch demo**. The program finds the file in your Downloads folder
   and adds the match.
 - **Several accounts?** Sign in to each one in Steam while the program runs. Each becomes a profile.
-- **Remove it:** Windows Settings, Apps, CS2 Traker, Uninstall.
+- **Remove it:** Windows Settings, Apps, CS2tracker, Uninstall.
 
 </details>
 
