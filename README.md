@@ -7,8 +7,9 @@
 Your Premier and Competitive matches, with stats and the mistakes worth fixing. They show up by themselves.
 
 <a href="https://github.com/Matei2193/CS2-Traker_ExE/releases/latest/download/CS2Traker-Setup.exe"><img src="docs/download.png" width="380" alt="Download for Windows"></a>
+<a href="https://matei2193.github.io/CS2-Tracker_ExE/"><img src="docs/lite.png" width="380" alt="Open Lite in your browser"></a>
 
-Free. For Windows.
+Free. The program is for Windows. **Lite** opens in any browser on a computer, also on a Mac: [what it does](#cs2tracker-lite).
 
 </div>
 
@@ -35,6 +36,18 @@ Under **Settings** you choose the theme, the text size, what opens first and how
 The **Aim trainer** page has one-minute exercises for flicks, headshots and tracking. **Your duels** lets you fight again up to ten gunfights you lost in your matches. Type in your CS2 sensitivity first, so the mouse turns as in the game. Paste your CS2 crosshair code to play with your own crosshair.
 
 ![A match in CS2tracker](docs/app.png)
+
+## CS2tracker Lite
+
+The same match pages in your browser, with nothing to install. The program does more: it brings in your matches by itself.
+
+1. Get the recording of a match, called a demo. In CS2, open your matches and download one; the file is in the CS2 folder,
+   under `game/csgo/replays`. On FACEIT, open the match and click **Watch demo**.
+2. Open [CS2tracker Lite](https://matei2193.github.io/CS2-Tracker_ExE/), click **Load demo** and choose the file.
+3. Keep the page open while it reads. A large demo can take a few minutes.
+
+The demo is read inside your browser and is not uploaded. Your matches stay in that browser, on that computer. Lite has no
+Highlights and does not find new matches.
 
 <details>
 <summary><b>Something is not working</b></summary>
